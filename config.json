@@ -1,35 +1,35 @@
 {
   "_instructions": "Replace every 0 with the real Discord ID. terms_version is a string you control — change it when your ToS updates.",
 
-  "guild_id": 0,
+  "guild_id": 1382036596936671322,
   "terms_version": "1.0",
 
   "roles": {
-    "owner":             0,
-    "staff":             0,
-    "newcomers":         0,
-    "commission_banned": 0
+    "owner":             1488189684524781688,
+    "staff":             1488203481817940090,
+    "newcomers":         1483523007547703501,
+    "commission_banned": 1488209214173220914
   },
 
   "categories": {
-    "tickets": 0
+    "tickets": 1488202577035264200
   },
 
   "channels": {
-    "welcome":            0,
-    "verify":             0,
-    "rules":              0,
-    "terms":              0,
-    "reviews":            0,
-    "general":            0,
-    "hire_me":            0,
-    "ticket_logs":        0,
-    "ticket_transcripts": 0,
-    "mod_logs":           0,
-    "bot_logs":           0,
-    "review_approval":    0,
-    "staff_chat":         0,
-    "staff_commands":     0
+    "welcome":            1488200769126531126,
+    "verify":             1488200844821266453,
+    "rules":              1483820335685042309,
+    "terms":              1488200904497959062,
+    "reviews":            1488202461628862657,
+    "general":            1481592459791437885,
+    "hire_me":            1488201753982795957,
+    "ticket_logs":        1488202746682282044,
+    "ticket_transcripts": 1488202860779933830,
+    "mod_logs":           1483820335685042312,
+    "bot_logs":           1488205500779724900,
+    "review_approval":    1488205235435601960,
+    "staff_chat":         1488205326929891489,
+    "staff_commands":     1488205373407232081
   },
 
   "reminders": {

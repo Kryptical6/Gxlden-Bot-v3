@@ -1,0 +1,41 @@
+{
+  "_instructions": "Replace every 0 with the real Discord ID. terms_version is a string you control — change it when your ToS updates.",
+
+  "guild_id": 0,
+  "terms_version": "1.0",
+
+  "roles": {
+    "owner":             0,
+    "staff":             0,
+    "newcomers":         0,
+    "commission_banned": 0
+  },
+
+  "categories": {
+    "tickets": 0
+  },
+
+  "channels": {
+    "welcome":            0,
+    "verify":             0,
+    "rules":              0,
+    "terms":              0,
+    "reviews":            0,
+    "general":            0,
+    "hire_me":            0,
+    "ticket_logs":        0,
+    "ticket_transcripts": 0,
+    "mod_logs":           0,
+    "bot_logs":           0,
+    "review_approval":    0,
+    "staff_chat":         0,
+    "staff_commands":     0
+  },
+
+  "reminders": {
+    "client_no_reply_hours": 24,
+    "staff_no_reply_hours":  48
+  },
+
+  "ticket_delete_delay_minutes": 10
+}

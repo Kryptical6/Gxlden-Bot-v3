@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS tickets (
     budget           TEXT,
     description      TEXT,
     deadline         TEXT,
-    references       TEXT,
+    "references"     TEXT,
     payment_method   TEXT,
     payment_status   TEXT    NOT NULL DEFAULT 'Not Discussed',
     terms_version    TEXT,
@@ -157,7 +157,7 @@ async def init_db(path: str = DB_PATH) -> None:
     log.info("Database initialised at %s", path)
 
 
-def _row_to_dict(row, cursor) -> Dict[str, Any]:
+def _row_to_dict(row, cursor) -> Optional[Dict[str, Any]]:
     """Convert aiosqlite Row to dict using cursor description."""
     if row is None:
         return None
